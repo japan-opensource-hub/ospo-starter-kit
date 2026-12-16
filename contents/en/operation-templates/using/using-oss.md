@@ -68,7 +68,7 @@ Licensing non-compliance creates legal risks while threatening project schedules
 Open source licenses fall into tiers based on obligation scopes:
 
 **Licenses with Relatively Few Obligations (MIT, BSD, Apache-2.0)**
-Impose relatively few obligations with limited verification requirements — primarily retaining copyright notices and license text, without requiring source code disclosure.
+These licenses generally require preserving copyright and license notices and may impose additional conditions such as notice or patent-related terms. They do not generally require providing the source code of applications that use the licensed software.
 
 **Licenses with Source Code Disclosure Obligations (GPL, AGPL)**
 Enforce copyleft reciprocity on derivative works, directly shaping architecture. Certain licenses (AGPL) trigger source disclosure obligations upon network service delivery, requiring particular care in SaaS environments.
