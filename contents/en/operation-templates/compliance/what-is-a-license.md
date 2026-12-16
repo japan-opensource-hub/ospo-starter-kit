@@ -154,7 +154,7 @@ Remember that the purpose of license management is not "restriction" but "creati
 Integrate existing Legal and IP consultation channels into compliance workflows.
 Compile past license inquiries and incidents — researching and organizing questions previously received by the Legal and IP departments makes the guide considerably more practical.
 
-■ Documenting Corporate Stances
+■ Customizing License Guidance
 
 Document your company's positions on license interpretation alongside concrete examples.
 Where a topic involves unavoidable nuance, it is acceptable to keep the description abstract — in that case, make sure your processes guide readers to a decision.
