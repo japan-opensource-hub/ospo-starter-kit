@@ -125,7 +125,7 @@ Rather than imposing a blanket ban, build a shared understanding of the applicab
 Work with Legal to establish internal decision criteria, based on the applicable license texts, relevant law, and concrete usage scenarios, for assessing derivative works, combinations of software, and the scope of source code provision obligations.
 Reviewing past questions and similar cases handled by Legal can also be helpful.
 
-■ Defining Distribution
+■ Defining Distribution and Network Use
 
 Clarify the internal definition of "distribution" — considering concrete scenarios such as whether transfers to subsidiaries, affiliates, and partner companies are included.
 Also establish a policy for AGPL usage in SaaS businesses: because AGPL triggers source code provision obligations even for services delivered over a network, clear guidelines are needed.
