@@ -133,7 +133,7 @@ Establish guidance for AGPL-covered software used in network services. Under AGP
 ■ Coupling Methods and License Impact
 
 Provide guidance on how static linking, dynamic linking, inter-process communication, and service boundaries may affect obligations under particular licenses.
-Develop guidelines for development teams choosing coupling methods, and consider incorporating license considerations into architecture reviews.
+Consider incorporating license review into architecture reviews. Use any mapping table as an initial screening aid, not a definitive legal determination.
 
 ■ Per-License Guidance
 
