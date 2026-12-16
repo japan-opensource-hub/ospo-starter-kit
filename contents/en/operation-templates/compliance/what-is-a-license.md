@@ -72,7 +72,7 @@ Open source licenses are categorized into five obligation tiers:
 **Note 2**: For LGPL-covered libraries in Category 3, distributing a linked application does not necessarily require providing the application’s own source code. However, recipients must be able to modify the LGPL-covered library and relink or replace it in accordance with the applicable LGPL version. Depending on the linking method, this may require providing application object files or another suitable mechanism. The LGPL-covered library’s source code, including applicable modifications, must also be provided as required by the license.
 
 Category 4 licenses, including the GPL, may require providing Corresponding Source for a covered combined or derivative work when it is distributed. Whether and how these requirements apply depends on the applicable license version, the relationship between components, and the method of integration.
-Category 5 licenses (AGPL) extend these obligations to SaaS delivery, requiring special caution from cloud service providers.
+Category 5 licenses, including the AGPL, may impose source code offering requirements when users interact with a modified covered program over a network. Cloud service providers should review the applicable license conditions and service architecture carefully.
 Category 1 and 2 permissive licenses impose low compliance overhead and minimal review friction.
 
 When projects combine components under multiple licenses, verify license compatibility to ensure terms do not conflict.
