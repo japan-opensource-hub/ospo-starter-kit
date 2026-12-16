@@ -121,7 +121,7 @@ Guidance for expanding and refining content to match your company context follow
 ■ Formulating Corporate Stances
 
 Because failure to comply with licenses that require source code provision can have significant consequences, establish a clear internal policy. 
-Avoid blanket bans that simply prohibit their use; instead, build a shared internal understanding based on correct knowledge.
+Rather than imposing a blanket ban, build a shared understanding of the applicable obligations and how to meet them.
 Work with Legal to establish internal interpretation criteria for "derivative works" and "combination," and formulate the scope of source code provision and classification standards for what can and cannot be provided.
 Researching similar past cases and questions received by the Legal department, and coordinating with them, is also effective.
 
