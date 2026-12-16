@@ -128,7 +128,7 @@ Reviewing past questions and similar cases handled by Legal can also be helpful.
 ■ Defining Distribution and Network Use
 
 Work with Legal to assess when transfers to subsidiaries, affiliates, and business partners constitute distribution under the applicable license.
-Also establish a policy for AGPL usage in SaaS businesses: because AGPL triggers source code provision obligations even for services delivered over a network, clear guidelines are needed.
+Establish guidance for AGPL-covered software used in network services. Under AGPLv3, when a modified covered program supports interaction with users over a network, those users may need to be offered its Corresponding Source. Assess the license version and actual service architecture.
 
 ■ Coupling Methods and License Impact
 
