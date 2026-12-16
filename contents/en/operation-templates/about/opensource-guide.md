@@ -56,7 +56,7 @@ Guidance for expanding and refining content to match your company context follow
 This document serves as the primary entry point for internal open source adoption.
 While subsequent pages detail open source concepts and benefits, this landing page must clearly articulate "Why our company engages in open source."
 
-■ Articulating the Reasons and the Policy
+■ Articulating Corporate Strategy
 
 Organize the strategic reasons the company engages with open source and reflect them in this document.
 Stating a policy that has executive approval strengthens internal momentum.
