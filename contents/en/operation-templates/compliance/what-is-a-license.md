@@ -69,7 +69,7 @@ Open source licenses are categorized into five obligation tiers:
 | **Category 5: Source Code Disclosure for Network Service Users** | Triggers source code disclosure obligations upon delivering software as a network service (SaaS). | AGPL |
 
 **Note 1**: Category 4 requires source code disclosure only for parts reached by copyleft reciprocity.
-**Note 2**: Under Category 3 LGPL, proprietary application code does not require source disclosure, but developers must provide object code or build mechanisms enabling users to relink modified library binaries. Under some licenses, provision of source code may also be required.
+**Note 2**: For LGPL-covered libraries in Category 3, distributing a linked application does not necessarily require providing the application’s own source code. However, recipients must be able to modify the LGPL-covered library and relink or replace it in accordance with the applicable LGPL version. Depending on the linking method, this may require providing application object files or another suitable mechanism. The LGPL-covered library’s source code, including applicable modifications, must also be provided as required by the license.
 
 Category 4 licenses (GPL, etc.) require providing source code for the parts reached by license propagation; GPL in particular covers static linking and same-process dynamic linking, significantly impacting how usage models are designed.
 Category 5 licenses (AGPL) extend these obligations to SaaS delivery, requiring special caution from cloud service providers.
