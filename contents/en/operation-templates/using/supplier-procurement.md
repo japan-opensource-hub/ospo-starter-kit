@@ -36,7 +36,7 @@ Establish and record mutual agreement with suppliers on the following items prio
 
 **Scope of Permitted Usage**
 
-We recommend permitting suppliers to use OSS while making prior verification of the OSS they use the baseline expectation.
+Permit suppliers to use OSS while establishing clear requirements for identifying and reviewing the OSS they propose to include. 
 On that basis, it is easier to operate if you set review criteria by license type: OSS under licenses with few obligations (MIT, BSD, etc.) has relatively limited verification requirements, whereas OSS under licenses with source code disclosure obligations (GPL, AGPL, etc.) calls for careful evaluation of the impact on your own products.
 
 For license details, see [What Is a License?](../compliance/what-is-a-license.md) and [Licenses with Source Code Disclosure Obligations](../compliance/source-disclosure-licenses.md).
