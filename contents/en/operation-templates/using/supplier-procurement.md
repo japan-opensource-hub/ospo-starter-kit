@@ -170,7 +170,7 @@ Categorize identified non-compliance issues by severity to drive appropriate res
 - Material failure to comply with applicable OSS license obligations, including required source code provision.
 - Critical or High vulnerabilities without an agreed mitigation or risk decision.
 - The deliverable is not in compliance with license conditions.
-- A large volume of undeclared OSS is included.
+- Significant amounts of OSS omitted from the supplier declaration.
 
 **Minor Issues (Resolvable Through Discussion and Adjustment)**
 
