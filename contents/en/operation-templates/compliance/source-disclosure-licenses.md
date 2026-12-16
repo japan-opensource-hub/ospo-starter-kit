@@ -54,7 +54,7 @@ Copyleft reciprocity varies by license family and technical coupling:
 **Strong Copyleft (GPL v2/v3)**
 Static or dynamic linking combines application components into a single derivative work, extending GPL terms across the combined work.
 
-**Weak / Component Copyleft (LGPL)**
+**Licenses Requiring Source Code for the OSS Component (LGPL)**
 Requires disclosing source code for the LGPL library itself, alongside providing object code or similar mechanisms allowing users to relink modified libraries. Proprietary application source code remains private; note, however, that these provision obligations arise even when the LGPL library itself is not modified.
 
 For detailed license descriptions, see **[Types of Licenses](../compliance/license-types.md)**.
