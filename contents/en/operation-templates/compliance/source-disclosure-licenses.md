@@ -55,7 +55,7 @@ Copyleft reciprocity varies by license family and technical coupling:
 Static or dynamic linking combines application components into a single derivative work, extending GPL terms across the combined work.
 
 **Licenses Requiring Source Code for the OSS Component (LGPL)**
-Requires disclosing source code for the LGPL library itself, alongside providing object code or similar mechanisms allowing users to relink modified libraries. Proprietary application source code remains private; note, however, that these provision obligations arise even when the LGPL library itself is not modified.
+When distributing software that incorporates an LGPL-covered library, the applicable LGPL version may require providing the library source code, including modifications, and allowing recipients to modify and relink or replace the library. Depending on the linking method and license version, this may involve providing application object files or another suitable mechanism. The application source code does not necessarily have to be provided. These obligations may apply even if the LGPL-covered library has not been modified.
 
 For detailed license descriptions, see **[Types of Licenses](../compliance/license-types.md)**.
 
