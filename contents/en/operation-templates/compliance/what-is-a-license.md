@@ -41,7 +41,7 @@ The Open Source Initiative (OSI) is the international body certifying open sourc
 ## Understanding and Achieving Compliance
 
 The first step in license compliance is explicitly defining your project's technical deployment model:
-Will software run strictly internally, undergo modification, link with other software, be distributed to customers, or be offered as a cloud service over the network?
+Will software run strictly internally, undergo modification, link with other software, be distributed to customers in binary forms, or be offered as a cloud service over network APIs?
 Ambiguity on deployment models yields opposite legal conclusions for the identical license.
 
 In enterprise contexts, "distribution" boundaries are frequently nuanced.
