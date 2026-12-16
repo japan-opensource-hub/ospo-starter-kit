@@ -120,7 +120,7 @@ Guidance for expanding and refining content to match your company context follow
 
 ■ Formulating Corporate Stances
 
-Because misuse of licenses with source code disclosure obligations has large impacts, establish a clear corporate policy.
+Because failure to comply with licenses that require source code provision can have significant consequences, establish a clear internal policy. 
 Avoid blanket bans that simply prohibit their use; instead, build a shared internal understanding based on correct knowledge.
 Work with Legal to establish internal interpretation criteria for "derivative works" and "combination," and formulate the scope of source code provision and classification standards for what can and cannot be provided.
 Researching similar past cases and questions received by the Legal department, and coordinating with them, is also effective.
