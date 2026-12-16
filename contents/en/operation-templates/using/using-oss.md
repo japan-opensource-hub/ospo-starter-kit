@@ -100,7 +100,7 @@ If a decision is difficult to make within your project in the following scenario
 - **Licenses with terms that require verification based on your usage model** (e.g., source code disclosure obligations, distribution under the same license, attaching copyright notices and license texts).
 - **Components potentially requiring commercial licensing**.
 - **Security vulnerabilities requiring specialized risk review** (consult Security).
-- **Adopting software not listed on the Internal OSS Inventory**.
+**Adopting software not listed on the Approved Internal OSS Inventory**.
 
 If your project team possesses strong open source expertise, you may execute evaluations autonomously. (*The OSPO exists to support project decision-making, not to make decisions on projects' behalf.*)
 
