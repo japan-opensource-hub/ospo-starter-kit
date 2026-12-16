@@ -151,7 +151,7 @@ Remember that the purpose of license management is not "restriction" but "creati
 
 ■ Integration with Internal Workflows
 
-Integrate existing IP department contacts and precedent review processes into the body text.
+Integrate existing Legal and IP consultation channels into compliance workflows.
 Compile past license inquiries and incidents — researching and organizing questions previously received by the Legal and IP departments makes the guide considerably more practical.
 
 ■ Documenting Corporate Stances
