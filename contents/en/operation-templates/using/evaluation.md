@@ -100,7 +100,7 @@ For mission-critical production workloads, verify whether commercial SLAs, enter
 
 1. **Over-Relying on Popularity Metrics**
 
-    Repository stars and download counts provide useful indicators but do not guarantee security, code quality, or architectural fit.
+    Repository stars and download counts provide useful indicators but do not guarantee security, code quality, or architectural fit. Treat popularity metrics as secondary data points behind technical evaluation.
     It also helps to understand why a project attracts attention. The fact that many people use it is reassuring, and many issues (including bugs) may already have been discovered.
     Still, treat popularity metrics as one reference point among many, and give more weight to technical fit and risk evaluation.
 
