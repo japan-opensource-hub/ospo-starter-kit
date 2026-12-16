@@ -127,7 +127,7 @@ Reviewing past questions and similar cases handled by Legal can also be helpful.
 
 ■ Defining Distribution and Network Use
 
-Clarify the internal definition of "distribution" — considering concrete scenarios such as whether transfers to subsidiaries, affiliates, and partner companies are included.
+Work with Legal to assess when transfers to subsidiaries, affiliates, and business partners constitute distribution under the applicable license.
 Also establish a policy for AGPL usage in SaaS businesses: because AGPL triggers source code provision obligations even for services delivered over a network, clear guidelines are needed.
 
 ■ Coupling Methods and License Impact
