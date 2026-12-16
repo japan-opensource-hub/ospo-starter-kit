@@ -156,7 +156,7 @@ Compile past license inquiries and incidents — researching and organizing ques
 
 ■ Customizing License Guidance
 
-Document your company's positions on license interpretation alongside concrete examples.
+Document your organization’s approach to interpreting and complying with licenses, with practical examples and a clear route for consulting Legal when questions remain. Guidance should be based on the applicable license terms and actual use cases.
 Where a topic involves unavoidable nuance, it is acceptable to keep the description abstract — in that case, make sure your processes guide readers to a decision.
 Leverage external examples from industry peers and similar business models.
 
