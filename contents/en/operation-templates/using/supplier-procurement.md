@@ -269,7 +269,7 @@ Aligning with internal decision-making processes is essential:
 
 Accumulating past issues and how they were handled, and using them as a knowledge base, makes future responses more efficient.
 
-■ Maturing the Process in Stages
+■ Procurement Incident Response
 
 Throughout this guide, we recommend continuously improving the following:
  * Start with basic requirements and add detail gradually through actual operation.
