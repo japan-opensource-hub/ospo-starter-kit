@@ -27,7 +27,7 @@ Because expecting perfect software that satisfies every requirement is unrealist
 ### Phase 1: Initial Screening
 
 Filter candidates rapidly to eliminate clearly unsuitable options early.
-The same applies to commercial software, but for open source, account for the fact that licenses differ substantially from commercial licenses and that projects are often run by communities.
+Unlike many commercial software evaluations, OSS evaluation often requires attention to community governance and license obligations that depend on how software is combined and distributed.
 Screen candidates against these baseline checks:
 
 **License Verification**
