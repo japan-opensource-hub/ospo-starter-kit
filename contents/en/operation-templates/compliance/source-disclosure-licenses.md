@@ -13,10 +13,10 @@ Expanding text according to the guide yields an even more practical document.
 ########################################################################################
 -->
 
-Among open source licenses, those imposing source code disclosure obligations require heightened vigilance.
+Among open source licenses, those imposing source code disclosure obligations require special caution.
 While general concepts are covered in **[What Is a License?](../compliance/what-is-a-license.md)**, this document details the specific characteristics of source disclosure licenses and their business impacts.
 
-## Why These Licenses Require Heightened Vigilance
+## Why These Licenses Require Special Caution
 
 Licenses with source code disclosure obligations (copyleft licenses) are designed to preserve software freedom permanently.
 
@@ -54,8 +54,8 @@ Copyleft reciprocity varies by license family and technical coupling:
 **Strong Copyleft (GPL v2/v3)**
 Static or dynamic linking combines application components into a single derivative work, extending GPL terms across the combined work.
 
-**Weak / Component Copyleft (LGPL)**
-Requires disclosing source code for the LGPL library itself, alongside providing object code or build scripts allowing users to relink modified libraries. Proprietary application source code linking to unmodified LGPL libraries remains private, though LGPL compliance obligations still apply.
+**Licenses Requiring Source Code for the OSS Component (LGPL)**
+When distributing software that incorporates an LGPL-covered library, the applicable LGPL version may require providing the library source code, including modifications, and allowing recipients to modify and relink or replace the library. Depending on the linking method and license version, this may involve providing application object files or another suitable mechanism. The application source code does not necessarily have to be provided. These obligations may apply even if the LGPL-covered library has not been modified.
 
 For detailed license descriptions, see **[Types of Licenses](../compliance/license-types.md)**.
 
@@ -120,16 +120,31 @@ Guidance for expanding and refining content to match your company context follow
 
 ■ Formulating Corporate Stances
 
-Avoid blanket bans on copyleft software; instead, establish clear corporate interpretations.
-Work with Legal to define internal boundaries for derivative works, distribution, and AGPL usage in SaaS.
+Because failure to comply with licenses that require source code provision can have significant consequences, establish a clear internal policy. 
+Rather than imposing a blanket ban, build a shared understanding of the applicable obligations and how to meet them.
+Work with Legal to establish internal decision criteria, based on the applicable license texts, relevant law, and concrete usage scenarios, for assessing derivative works, combinations of software, and the scope of source code provision obligations.
+Reviewing past questions and similar cases handled by Legal can also be helpful.
 
-■ Coupling Methods and Copyleft Scope
+■ Defining Distribution and Network Use
 
-Provide clear architectural mapping tables illustrating how dynamic linking, static linking, microservices, and IPC interact with copyleft licenses.
+Work with Legal to assess when transfers to subsidiaries, affiliates, and business partners constitute distribution under the applicable license.
+Establish guidance for AGPL-covered software used in network services. Under AGPLv3, when a modified covered program supports interaction with users over a network, those users may need to be offered its Corresponding Source. Assess the license version and actual service architecture.
+
+■ Coupling Methods and License Impact
+
+Provide guidance on how static linking, dynamic linking, inter-process communication, and service boundaries may affect obligations under particular licenses.
+Consider incorporating license review into architecture reviews. Use any mapping table as an initial screening aid, not a definitive legal determination.
+
+■ Per-License Guidance
+
+For detailed explanations and interpretations of individual licenses, link to trusted external commentary as needed.
+Creating a license-by-license usability matrix, and researching and sharing how industry peers handle similar licenses, is also recommended.
 
 ■ Process Integration
 
-Empower development teams to evaluate copyleft software autonomously through clear decision trees, reserving OSPO consultations for complex edge cases.
+Publish guidelines that let development teams evaluate software under these licenses autonomously.
+Consider policies for SCA tool usage and provide developer training on license evaluation.
+Establish a consultation flow to the OSPO for uncertain cases — the OSPO exists to support development teams' decisions, not to make decisions on their behalf.
 
 ########################################################################################
 ########################################################################################
