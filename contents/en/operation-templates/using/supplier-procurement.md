@@ -271,7 +271,7 @@ Accumulating past issues and how they were handled, and using them as a knowledg
 
 ■ Procurement Incident Response
 
-Throughout this guide, we recommend continuously improving the following:
+Define decision-making authority for procurement non-compliance, prepare communication templates, and establish standard SLAs for supplier remediation.
  * Start with basic requirements and add detail gradually through actual operation.
  * Collect feedback from suppliers to improve feasibility.
  * Document both successes and failures to promote organizational learning.
