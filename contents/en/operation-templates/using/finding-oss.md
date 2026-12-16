@@ -47,7 +47,7 @@ Real-world troubleshooting experiences and performance benchmarks provide vital 
 License verification represents a critical evaluation step.
 Inspect `LICENSE` files and `README` documentation to confirm license types, evaluating compatibility against your deployment model (internal use, binary distribution, SaaS delivery).
 
-Pay close attention to terms requiring source code provision upon modification or redistribution, terms triggered by delivery over a network, and terms requiring a commercial license beyond a certain usage scale or purpose.
+Pay close attention to license terms that may require source code provision when software is distributed, terms that may apply when users interact with modified software over a network, and terms requiring a commercial license for certain uses. These are examples only; always check the specific license conditions and how the software will be used.
 These are not the only cases: obligations vary widely depending on how you use the software, so always check the specific conditions of each license.
 Review criteria in [What Is a License?](../compliance/what-is-a-license.md) and [Licenses with Source Code Disclosure Obligations](../compliance/source-disclosure-licenses.md), consulting the OSPO when terms are ambiguous.
 
