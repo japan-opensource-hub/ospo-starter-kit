@@ -32,7 +32,7 @@ Screen candidates against these baseline checks:
 
 **License Verification**
 Inspect `LICENSE` files and `README` documentation to confirm license types and verify compatibility with your deployment model (internal tool, binary distribution, SaaS service).
-For licenses with source disclosure obligations (GPL, AGPL) or software that may require a commercial license, consult the OSPO during initial screening, as verification requirements vary by usage model.
+For software under licenses that may require source code provision (such as GPL or AGPL), or software that may require a commercial license, check the obligations against the intended usage model and consult the OSPO or designated internal contact when needed.
 
 **Activity Baseline**
 Verify whether repositories have commits, issue activity, or merged pull requests within the past six months.
