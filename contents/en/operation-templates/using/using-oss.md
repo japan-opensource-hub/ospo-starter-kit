@@ -71,7 +71,7 @@ Open source licenses fall into tiers based on obligation scopes:
 These licenses generally require preserving copyright and license notices and may impose additional conditions such as notice or patent-related terms. They do not generally require providing the source code of applications that use the licensed software.
 
 **Licenses That May Require Source Code Provision (GPL, AGPL)**
-Enforce copyleft reciprocity on derivative works, directly shaping architecture. Certain licenses (AGPL) trigger source disclosure obligations upon network service delivery, requiring particular care in SaaS environments.
+Depending on how covered software is modified, combined, and distributed, these licenses may require providing Corresponding Source and licensing a covered work under the applicable license terms. AGPLv3 may also require offering Corresponding Source to users interacting with a modified covered program over a network. Review the applicable license and usage scenario before deciding on the architecture.
 
 **Component-Level Source Disclosure Licenses (LGPL, MPL)**
 Occupy a middle ground, relaxing copyleft disclosure obligations across dynamic linking or module boundaries.
