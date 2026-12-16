@@ -167,7 +167,7 @@ Categorize identified non-compliance issues by severity to drive appropriate res
 
 **Critical Issues (Immediate Response Required)**
 
-- OSS under a license with source code disclosure obligations is used improperly, without those obligations being met.
+- Material failure to comply with applicable OSS license obligations, including required source code provision.
 - Critical/High severity vulnerabilities are present.
 - The deliverable is not in compliance with license conditions.
 - A large volume of undeclared OSS is included.
