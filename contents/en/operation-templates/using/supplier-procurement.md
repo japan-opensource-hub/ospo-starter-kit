@@ -37,7 +37,7 @@ Establish and record mutual agreement with suppliers on the following items prio
 **Scope of Permitted Usage**
 
 Permit suppliers to use OSS while establishing clear requirements for identifying and reviewing the OSS they propose to include. 
-On that basis, it is easier to operate if you set review criteria by license type: OSS under licenses with few obligations (MIT, BSD, etc.) has relatively limited verification requirements, whereas OSS under licenses with source code disclosure obligations (GPL, AGPL, etc.) calls for careful evaluation of the impact on your own products.
+Set review criteria according to the applicable license obligations and intended use. Licenses such as MIT and BSD often require relatively straightforward checks, while GPL- or AGPL-covered components may require additional review of distribution, integration, and source code provision obligations.
 
 For license details, see [What Is a License?](../compliance/what-is-a-license.md) and [Licenses with Source Code Disclosure Obligations](../compliance/source-disclosure-licenses.md).
 
